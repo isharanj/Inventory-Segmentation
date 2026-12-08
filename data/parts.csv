@@ -1,0 +1,301 @@
+part_id,category,unit_cost_inr,planned_lead_time_wks,moq
+P0001,Piston,1161.47,4,1
+P0002,Sensor,468.02,8,1
+P0003,Bearing,341.32,2,1
+P0004,Gasket,142.0,2,10
+P0005,Gasket,74.95,4,5
+P0006,Sensor,245.96,5,50
+P0007,Piston,379.06,6,5
+P0008,Bearing,2343.49,4,50
+P0009,Injector,455.66,8,5
+P0010,Piston,1068.71,4,10
+P0011,Fuel pump,242.78,2,1
+P0012,Filter,122.31,1,5
+P0013,Bearing,152.38,8,25
+P0014,Sensor,193.69,2,50
+P0015,Bearing,3360.8,8,25
+P0016,Sensor,175.93,3,1
+P0017,Fuel pump,925.15,1,5
+P0018,Injector,162.15,3,1
+P0019,Sensor,1015.4,5,1
+P0020,Gasket,587.82,4,10
+P0021,Fuel pump,342.01,7,10
+P0022,Turbo part,384.02,5,10
+P0023,Injector,207.82,4,25
+P0024,Filter,624.87,6,10
+P0025,Sensor,253.78,8,25
+P0026,Bearing,117.43,4,1
+P0027,Gasket,111.44,2,1
+P0028,Sensor,475.35,4,10
+P0029,Fuel pump,1940.22,7,25
+P0030,Gasket,469.4,2,1
+P0031,Gasket,355.25,8,5
+P0032,Injector,532.34,5,10
+P0033,Piston,1476.55,5,1
+P0034,Fuel pump,498.12,3,5
+P0035,Filter,265.21,8,25
+P0036,Piston,1209.25,1,10
+P0037,Sensor,614.14,3,1
+P0038,Sensor,1857.93,4,25
+P0039,Turbo part,480.44,4,1
+P0040,Bearing,117.57,4,25
+P0041,Injector,101.83,2,1
+P0042,Sensor,2084.73,2,5
+P0043,Bearing,2242.01,1,5
+P0044,Turbo part,334.27,5,1
+P0045,Piston,272.67,3,25
+P0046,Filter,1724.87,5,1
+P0047,Gasket,132.21,5,1
+P0048,Filter,163.49,6,1
+P0049,Bearing,761.12,5,10
+P0050,Sensor,269.58,6,25
+P0051,Sensor,397.96,5,50
+P0052,Injector,339.69,6,1
+P0053,Turbo part,560.62,5,5
+P0054,Gasket,1634.26,3,1
+P0055,Gasket,437.93,2,5
+P0056,Piston,761.59,7,50
+P0057,Fuel pump,51.49,3,10
+P0058,Injector,380.98,5,5
+P0059,Bearing,172.13,2,5
+P0060,Bearing,118.23,4,25
+P0061,Filter,166.22,5,5
+P0062,Bearing,286.39,6,1
+P0063,Turbo part,999.61,5,5
+P0064,Filter,106.17,3,1
+P0065,Gasket,412.44,8,1
+P0066,Turbo part,246.48,5,1
+P0067,Filter,288.24,7,5
+P0068,Turbo part,1090.32,6,10
+P0069,Piston,685.11,5,1
+P0070,Gasket,1523.65,8,5
+P0071,Sensor,342.74,2,50
+P0072,Injector,199.44,8,10
+P0073,Gasket,319.77,7,5
+P0074,Injector,509.77,5,1
+P0075,Bearing,477.25,6,25
+P0076,Gasket,135.24,5,1
+P0077,Turbo part,437.88,3,1
+P0078,Injector,502.55,7,25
+P0079,Fuel pump,4958.9,2,5
+P0080,Bearing,2613.14,3,10
+P0081,Filter,170.41,5,5
+P0082,Gasket,300.09,7,10
+P0083,Injector,92.58,4,1
+P0084,Sensor,221.57,4,1
+P0085,Bearing,548.44,1,1
+P0086,Bearing,1335.84,1,1
+P0087,Piston,192.94,1,25
+P0088,Turbo part,207.95,1,1
+P0089,Sensor,46.72,7,5
+P0090,Sensor,339.95,7,10
+P0091,Gasket,138.25,7,10
+P0092,Sensor,235.57,1,5
+P0093,Sensor,166.43,1,5
+P0094,Gasket,364.02,3,50
+P0095,Filter,68.97,5,10
+P0096,Turbo part,92.24,3,25
+P0097,Injector,3363.41,4,25
+P0098,Bearing,110.39,2,10
+P0099,Bearing,133.58,6,1
+P0100,Injector,2510.85,3,5
+P0101,Sensor,7306.59,1,1
+P0102,Injector,123.95,6,10
+P0103,Sensor,276.78,8,50
+P0104,Piston,562.85,1,5
+P0105,Sensor,2253.33,4,5
+P0106,Sensor,149.1,7,1
+P0107,Sensor,312.99,6,50
+P0108,Bearing,870.27,7,1
+P0109,Gasket,617.84,4,1
+P0110,Bearing,274.6,3,1
+P0111,Turbo part,349.9,6,1
+P0112,Sensor,101.15,2,5
+P0113,Fuel pump,315.23,2,5
+P0114,Gasket,306.46,5,1
+P0115,Fuel pump,504.53,6,1
+P0116,Fuel pump,229.55,1,1
+P0117,Piston,640.98,5,5
+P0118,Injector,1101.23,3,1
+P0119,Injector,467.26,5,10
+P0120,Piston,568.62,8,1
+P0121,Gasket,421.84,1,1
+P0122,Bearing,400.03,8,5
+P0123,Bearing,194.4,4,5
+P0124,Gasket,548.92,7,1
+P0125,Sensor,362.92,4,1
+P0126,Fuel pump,3244.23,3,25
+P0127,Piston,1929.12,7,1
+P0128,Sensor,588.34,6,5
+P0129,Fuel pump,186.5,2,5
+P0130,Bearing,131.51,6,1
+P0131,Fuel pump,1316.34,7,5
+P0132,Fuel pump,520.2,4,10
+P0133,Piston,646.52,8,25
+P0134,Fuel pump,69.89,6,1
+P0135,Sensor,1011.21,3,1
+P0136,Turbo part,630.1,1,1
+P0137,Fuel pump,131.77,6,5
+P0138,Piston,249.62,2,10
+P0139,Turbo part,520.7,7,1
+P0140,Gasket,421.55,5,1
+P0141,Filter,298.66,4,50
+P0142,Injector,360.67,2,1
+P0143,Turbo part,310.9,6,5
+P0144,Gasket,465.93,2,10
+P0145,Filter,1742.29,4,1
+P0146,Sensor,30.72,7,1
+P0147,Piston,315.64,8,1
+P0148,Injector,477.22,8,25
+P0149,Sensor,537.78,8,1
+P0150,Piston,275.77,5,1
+P0151,Sensor,69.04,2,1
+P0152,Turbo part,555.27,7,1
+P0153,Filter,2250.29,7,10
+P0154,Turbo part,86.28,8,1
+P0155,Gasket,948.89,6,5
+P0156,Bearing,287.99,2,5
+P0157,Injector,376.21,5,25
+P0158,Fuel pump,139.57,4,1
+P0159,Fuel pump,286.29,7,25
+P0160,Sensor,1467.78,4,10
+P0161,Filter,716.31,3,1
+P0162,Bearing,2261.48,1,10
+P0163,Gasket,1298.38,7,25
+P0164,Gasket,620.52,7,1
+P0165,Gasket,2287.92,1,25
+P0166,Sensor,620.46,4,5
+P0167,Turbo part,915.48,4,10
+P0168,Injector,297.35,4,50
+P0169,Turbo part,427.52,8,5
+P0170,Piston,199.15,2,25
+P0171,Piston,1076.05,3,1
+P0172,Piston,123.12,2,10
+P0173,Sensor,874.64,2,10
+P0174,Bearing,330.57,8,1
+P0175,Bearing,1290.41,8,5
+P0176,Gasket,847.54,1,1
+P0177,Bearing,2470.34,6,1
+P0178,Injector,830.68,2,1
+P0179,Filter,83.05,2,1
+P0180,Fuel pump,374.1,3,1
+P0181,Filter,123.9,2,1
+P0182,Injector,238.22,4,10
+P0183,Gasket,1812.92,8,10
+P0184,Bearing,756.72,5,10
+P0185,Gasket,198.85,6,1
+P0186,Gasket,145.15,4,25
+P0187,Injector,413.33,1,5
+P0188,Gasket,118.5,1,1
+P0189,Injector,204.45,3,1
+P0190,Turbo part,546.47,2,10
+P0191,Bearing,1270.01,7,1
+P0192,Bearing,735.26,7,5
+P0193,Fuel pump,40.45,7,50
+P0194,Turbo part,542.31,6,1
+P0195,Filter,429.88,5,1
+P0196,Piston,605.08,6,50
+P0197,Turbo part,2013.59,4,5
+P0198,Piston,50.82,6,1
+P0199,Turbo part,221.49,7,25
+P0200,Filter,722.25,7,25
+P0201,Turbo part,82.26,5,5
+P0202,Filter,1750.07,1,10
+P0203,Gasket,578.14,6,1
+P0204,Bearing,932.67,3,1
+P0205,Gasket,226.0,6,5
+P0206,Turbo part,902.55,5,1
+P0207,Sensor,1164.37,8,10
+P0208,Filter,504.89,3,25
+P0209,Turbo part,505.66,8,1
+P0210,Sensor,524.17,7,5
+P0211,Turbo part,168.7,3,1
+P0212,Bearing,345.14,4,25
+P0213,Sensor,343.42,5,1
+P0214,Gasket,586.9,7,10
+P0215,Bearing,1087.12,6,5
+P0216,Turbo part,138.79,7,5
+P0217,Piston,353.0,3,10
+P0218,Piston,1759.74,5,10
+P0219,Gasket,190.16,4,5
+P0220,Filter,175.78,8,10
+P0221,Injector,489.69,3,50
+P0222,Gasket,930.62,5,5
+P0223,Bearing,404.6,1,5
+P0224,Injector,1510.85,7,1
+P0225,Bearing,942.24,4,10
+P0226,Turbo part,928.23,3,5
+P0227,Sensor,696.16,5,5
+P0228,Fuel pump,4101.54,4,1
+P0229,Fuel pump,325.81,7,25
+P0230,Injector,53.94,5,5
+P0231,Gasket,1989.66,5,10
+P0232,Sensor,253.1,1,1
+P0233,Piston,445.57,1,50
+P0234,Sensor,1481.8,4,1
+P0235,Gasket,80.58,8,1
+P0236,Bearing,114.41,8,25
+P0237,Bearing,80.66,6,25
+P0238,Gasket,180.79,6,1
+P0239,Turbo part,620.86,4,5
+P0240,Bearing,675.63,2,10
+P0241,Injector,527.28,1,25
+P0242,Fuel pump,97.39,3,5
+P0243,Piston,39.7,3,5
+P0244,Bearing,422.34,2,10
+P0245,Bearing,249.56,3,10
+P0246,Piston,633.24,1,10
+P0247,Sensor,807.08,5,5
+P0248,Gasket,459.3,8,1
+P0249,Sensor,855.42,6,25
+P0250,Piston,503.04,4,25
+P0251,Injector,679.62,4,10
+P0252,Gasket,197.71,3,1
+P0253,Injector,334.24,2,1
+P0254,Turbo part,486.99,5,10
+P0255,Bearing,908.68,5,1
+P0256,Injector,269.81,1,50
+P0257,Bearing,673.6,4,5
+P0258,Piston,306.63,3,10
+P0259,Injector,355.64,2,25
+P0260,Fuel pump,916.89,6,5
+P0261,Sensor,54.51,5,1
+P0262,Injector,109.4,6,10
+P0263,Turbo part,90.86,6,5
+P0264,Filter,38.78,8,5
+P0265,Filter,203.0,7,10
+P0266,Fuel pump,846.32,5,50
+P0267,Gasket,300.84,8,5
+P0268,Turbo part,487.48,4,1
+P0269,Fuel pump,1188.78,8,5
+P0270,Fuel pump,1508.92,7,5
+P0271,Turbo part,373.28,6,1
+P0272,Piston,1548.51,8,1
+P0273,Injector,438.6,5,10
+P0274,Filter,173.13,6,1
+P0275,Gasket,220.76,3,50
+P0276,Gasket,91.01,8,1
+P0277,Gasket,164.57,5,1
+P0278,Sensor,279.62,7,10
+P0279,Piston,893.41,4,25
+P0280,Piston,2235.53,7,1
+P0281,Turbo part,100.41,1,1
+P0282,Gasket,592.47,1,1
+P0283,Bearing,141.3,5,5
+P0284,Gasket,643.01,6,5
+P0285,Gasket,350.86,7,1
+P0286,Filter,64.11,4,1
+P0287,Injector,1012.08,6,5
+P0288,Fuel pump,218.43,5,50
+P0289,Fuel pump,234.53,8,10
+P0290,Gasket,137.24,6,5
+P0291,Sensor,207.93,4,1
+P0292,Turbo part,613.61,8,1
+P0293,Filter,331.03,1,1
+P0294,Turbo part,555.64,8,10
+P0295,Fuel pump,574.43,2,25
+P0296,Fuel pump,1498.36,3,25
+P0297,Sensor,283.92,7,50
+P0298,Gasket,91.34,6,50
+P0299,Turbo part,1162.92,8,50
+P0300,Piston,287.14,6,1

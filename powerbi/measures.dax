@@ -1,0 +1,84 @@
+// Power BI: what-if slider for one segment's service level
+//
+// Setup (Power BI Desktop)
+//  1. Load the CSVs from ./output: portfolio_summary.csv, sensitivity_for_slider.csv,
+//     segment_policies.csv, segment_comparison.csv.
+//  2. Modeling > New parameter > Numeric range: name "Service Level", min 0.80, max 0.99,
+//     increment 0.01, add slicer. Power BI creates the table 'Service Level' with the
+//     column 'Service Level Value'. Rename it if your version differs.
+//  3. Add a slicer on sensitivity_for_slider[segment] (only X/Y segments appear there,
+//     because Z and N segments do not use a service-level target).
+//
+// The slider does not re-run the simulation. It looks up the precomputed result for
+// the chosen segment and level. Scenario values are exact for the grid 0.80-0.99 in 0.01 steps.
+
+Selected Segment =
+SELECTEDVALUE ( sensitivity_for_slider[segment] )
+
+Selected Service Level =
+ROUND ( SELECTEDVALUE ( 'Service Level'[Service Level Value], 0.98 ), 2 )
+
+// Total portfolio inventory value with the selected segment at the slider's level
+// and every other segment at its recommended policy.
+Scenario Inventory Value =
+VAR seg = [Selected Segment]
+VAR lvl = [Selected Service Level]
+VAR scenario =
+    CALCULATE (
+        MAX ( sensitivity_for_slider[portfolio_inventory_value_inr] ),
+        sensitivity_for_slider[segment] = seg,
+        sensitivity_for_slider[service_level] = lvl
+    )
+RETURN
+IF ( ISBLANK ( seg ), [Recommended Inventory Value], scenario )
+
+Scenario Fill Rate =
+VAR seg = [Selected Segment]
+VAR lvl = [Selected Service Level]
+VAR scenario =
+    CALCULATE (
+        MAX ( sensitivity_for_slider[portfolio_fill_rate] ),
+        sensitivity_for_slider[segment] = seg,
+        sensitivity_for_slider[service_level] = lvl
+    )
+RETURN
+IF ( ISBLANK ( seg ), [Recommended Fill Rate], scenario )
+
+Recommended Inventory Value =
+CALCULATE (
+    SUM ( portfolio_summary[avg_inventory_value_inr] ),
+    portfolio_summary[policy] = "Recommended"
+)
+
+Current Inventory Value =
+CALCULATE (
+    SUM ( portfolio_summary[avg_inventory_value_inr] ),
+    portfolio_summary[policy] = "Current"
+)
+
+Recommended Fill Rate =
+CALCULATE (
+    MAX ( portfolio_summary[fill_rate] ),
+    portfolio_summary[policy] = "Recommended"
+)
+
+Current Fill Rate =
+CALCULATE (
+    MAX ( portfolio_summary[fill_rate] ),
+    portfolio_summary[policy] = "Current"
+)
+
+// Change versus the recommended plan at the slider's setting
+Value Change vs Recommended (%) =
+DIVIDE ( [Scenario Inventory Value] - [Recommended Inventory Value], [Recommended Inventory Value] )
+
+Fill Rate Change vs Recommended (pts) =
+( [Scenario Fill Rate] - [Recommended Fill Rate] ) * 100
+
+// Shown when the selected segment has no slider data (Z, N or an unpopulated segment)
+Slider Note =
+IF (
+    ISBLANK ( [Selected Segment] ),
+    "Select one X or Y segment to move its service level.",
+    BLANK ()
+)
